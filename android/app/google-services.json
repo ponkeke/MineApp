@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "711972710067",
+    "project_id": "auqui1",
+    "storage_bucket": "auqui1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:711972710067:android:353e98c86968e6573bf2c6",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "711972710067-dmaoklpisrl8ebs4tthmn1udqfcqf4os.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfspuL4U9olvGJy-k1DQyaYEFENt6hcEE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "711972710067-dmaoklpisrl8ebs4tthmn1udqfcqf4os.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
